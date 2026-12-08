@@ -1,0 +1,37 @@
+* {
+    color: black;
+}
+
+.one {
+    color: black;
+    background-color: indianred;
+}
+
+.two {
+    color: blue;
+    font-size: 50px;
+}
+
+.three {
+    background-color: indianred;
+    font-size: 40px;
+}
+
+.four {
+    background-color: chartreuse;
+    font-size: 40px;
+}
+
+.btn1, .btn2 {
+    font-size: 20px;
+}
+
+.btn1 {
+    color: aliceblue;
+    background-color: black;
+}
+
+.btn2 {
+    color: black;
+    background-color: gold;
+}
